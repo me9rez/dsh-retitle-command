@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session title refresh",
+    "description": "Adds a /retitle command that explicitly refreshes the session title from every message in the session, including titles pinned by a manual rename.",
+    "detail": "README.md"
+  }
+}

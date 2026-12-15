@@ -1,0 +1,11 @@
+# Registers the /retitle command. The handler calls the session-title service's
+# explicit refresh, which re-runs the registered title provider even when a
+# manual rename pinned the title.
+#
+# The provider's token cap / route override lives in the profile's own
+# cordis.patch.yml (the last patch layer), not here: bundle-layer order changes
+# whenever a bundle is toggled in the Plugins page, and a bundle-layer override
+# of another bundle's row silently skips when that row is not yet inserted.
+- insert:
+    - id: retitle-command
+      name: '@local/dsh-retitle-command'
